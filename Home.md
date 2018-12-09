@@ -2,11 +2,16 @@
 
 ### Will you add
 
- - Tinker's Construct / Tinker's Armory 
- No I believe they make fundamental alterations to the nature of Minecraft, enchanting and more without substantially returning anything to the game in return. At this time there are no plans to add either of these mods
- - Ender IO 
+ - Tinker's Construct / Tinker's Armory? 
+
+No I believe they make fundamental alterations to the nature of Minecraft, enchanting and more without substantially returning anything to the game in return. At this time there are no plans to add either of these mods
+
+ - Ender IO?
+
 I consider EnderIO a tech mod that breaks the overall aesthetic far too much 
+
  - what will you add? 
+
 If you can make a solid case for it, and it fits the overall aesthetic without overwhelming the pack in terms of size (as I think the pack is already far too heavy at 73 Mods) 
 
 ### What help do you need? 
