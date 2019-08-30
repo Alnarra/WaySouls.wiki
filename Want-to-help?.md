@@ -1,0 +1,1 @@
+One of the biggest areas that I need help in right now is writing quest or getting quest related bugs locked down. If you have any interest in doing so let me know 
