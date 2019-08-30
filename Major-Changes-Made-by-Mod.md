@@ -1,7 +1,6 @@
 The following are changes made by the Modpack which may affect the mods present
 
 Changes from Vanilla: 
-- Netherwart requires a Golden Bone Hoe and has to be planted on soul sand that has been tilled with said hoe
 - Bread recipe altered by Pam's Harvestcraft 
 
 Changes to Mods: 
