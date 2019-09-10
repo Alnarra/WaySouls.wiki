@@ -4,7 +4,6 @@ Changes from Vanilla:
 - Bread recipe altered by Pam's Harvestcraft 
 
 Changes to Mods: 
-- Totemic Whittling Knife requires resources from multiple other mods to create
 - Loot Tables across virtually all areas have been altered
 - Metals have been unified down to a single texture/resource and some metals have been outright removed including
 * Constantan 
@@ -24,4 +23,4 @@ Changes to Mods:
 - Gravestones don't generate a death note (Seemed redundant with Journey Map) 
 - Abysslcraft biome generation tuned down 
 - Dynamic Surroundings overlays disabled in favor of More Overlays
-- Added over 200 Quest to help the player explore the various mods. 
+- Added over 250 Quest to help the player explore the various mods. 
