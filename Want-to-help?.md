@@ -11,7 +11,13 @@ The following mods need their quest lines extended or corrected
 - Botania
 - Astral Sorcery 
 - Totemic 
+- Blood Magic 
+- Embers
+- Immersive Engineering. 
 
 Additional mods that may require quest
 
 - Reliquary 
+- Animania 
+- Quark 
+- Waystones 
