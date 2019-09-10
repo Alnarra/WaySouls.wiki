@@ -6,10 +6,10 @@ Changes from Vanilla:
 Changes to Mods: 
 - Loot Tables across virtually all areas have been altered
 - Metals have been unified down to a single texture/resource and some metals have been outright removed including
-* Constantan 
-* Nickel 
-* Tin 
-* Uranium 
+> * Constantan 
+> * Nickel 
+> * Tin 
+> * Uranium 
 - Only one source of a decorative block will spawn (IE Only astral sorcery marble will spawn), adjustments have been made to ensure that chisel still has a method for converting them
 - Only one variety of fruit/vegetable/bee is allowed to spawn. Various recipes have been adjusted to compensate. (IE Only Rustic Grapes are allowed to spawn instead of Rustic / Harvestcraft / etc) 
 - Abyssalcraft's interference with the world has been largely tuned down
