@@ -2,6 +2,7 @@ The following are changes made by the Modpack which may affect the mods present
 
 Changes from Vanilla: 
 - Bread recipe altered by Pam's Harvestcraft 
+- Trees fundamentally altered by Dynamic trees (mechanics are VERY similar but have obvious differentiations) 
 
 Changes to Mods: 
 - Loot Tables across virtually all areas have been altered
@@ -24,3 +25,6 @@ Changes to Mods:
 - Abysslcraft biome generation tuned down 
 - Dynamic Surroundings overlays disabled in favor of More Overlays
 - Added over 250 Quest to help the player explore the various mods. 
+- Copper generation forced closer to surface to allow more spawning spots below Y=20 
+- Bewitchment Opal and Garnet disabled in favor of a single gem (Amethyst) 
+
